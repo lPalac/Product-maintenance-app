@@ -1,0 +1,13 @@
+{
+  "env": {
+    "TRACKER_TZ": "UTC"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(scripts/track.sh:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}
