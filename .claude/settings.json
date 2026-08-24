@@ -1,6 +1,6 @@
 {
   "env": {
-    "TRACKER_TZ": "UTC"
+    "TRACKER_TZ": "Europe/Zagreb"
   },
   "permissions": {
     "allow": [

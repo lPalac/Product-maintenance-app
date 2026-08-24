@@ -54,8 +54,9 @@ correct local day:
 export TRACKER_TZ=Europe/Zagreb
 ```
 
-It is also set in `.claude/settings.json` for Claude sessions — change it there
-to your zone.
+It is set to `Europe/Zagreb` in `.claude/settings.json`, which covers Claude
+sessions. The `export` above is still needed for your own terminal — settings.json
+does not reach a plain shell.
 
 ## Format contract
 
